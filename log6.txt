@@ -1,0 +1,30 @@
+Scope: 2 of 3 workspace projects
+server dev$ ts-node-dev --respawn --transpile-only index.ts
+client dev$ vite --host
+client dev:   VITE v7.0.6  ready in 353 ms
+client dev:   ➜  Local:   http://localhost:5173/
+client dev:   ➜  Network: http://192.168.56.1:5173/
+client dev:   ➜  Network: http://192.168.0.103:5173/
+server dev: [INFO] 13:12:46 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.2)
+server dev: Error: Cannot find module '.prisma/client/default'
+server dev: Require stack:
+server dev: - C:\Users\Administrador\Zelo\node_modules\.pnpm\@prisma+client@6.13.0_prism_ae0478d6671c1b60ab2565f0ae43ad84\node_modules\@prisma\client\default.js
+server dev: - C:\Users\Administrador\Zelo\server\database.ts
+server dev: - C:\Users\Administrador\Zelo\server\auth.ts
+server dev: - C:\Users\Administrador\Zelo\server\index.ts
+server dev:     at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+server dev:     at Function._load (node:internal/modules/cjs/loader:1055:27)
+server dev:     at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+server dev:     at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+server dev:     at Module.require (node:internal/modules/cjs/loader:1311:12)
+server dev:     at require (node:internal/modules/helpers:136:16)
+server dev:     at Object.<anonymous> (C:\Users\Administrador\Zelo\node_modules\.pnpm\@prisma+client@6.13.0_prism_ae0478d6671c1b60ab2565f0ae43ad84\node_modules\@prisma\client\default.js:2:6)
+server dev:     at Module.<anonymous> (node:internal/modules/cjs/loader:1554:14)
+server dev:     at Module._compile (C:\Users\Administrador\Zelo\node_modules\.pnpm\source-map-support@0.5.21\node_modules\source-map-support\source-map-support.js:568:25)
+server dev:     at node:internal/modules/cjs/loader:1706:10
+server dev: [ERROR] 13:12:47 Error: Cannot find module '.prisma/client/default'
+server dev: Require stack:
+server dev: - C:\Users\Administrador\Zelo\node_modules\.pnpm\@prisma+client@6.13.0_prism_ae0478d6671c1b60ab2565f0ae43ad84\node_modules\@prisma\client\default.js
+server dev: - C:\Users\Administrador\Zelo\server\database.ts
+server dev: - C:\Users\Administrador\Zelo\server\auth.ts
+server dev: - C:\Users\Administrador\Zelo\server\index.ts

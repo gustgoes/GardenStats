@@ -1,0 +1,49 @@
+-- WARNING: This schema is for context only and is not meant to be run.
+-- Table order and constraints may not be valid for execution.
+
+CREATE TABLE public.last_searched_players (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  username text NOT NULL,
+  hotel text NOT NULL,
+  searched_at timestamp with time zone NOT NULL DEFAULT now(),
+  CONSTRAINT last_searched_players_pkey PRIMARY KEY (id)
+);
+CREATE TABLE public.level_99_achievers (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  username text NOT NULL,
+  hotel text NOT NULL,
+  achieved_at timestamp with time zone NOT NULL DEFAULT now(),
+  hotel_rank integer NOT NULL,
+  global_rank integer,
+  CONSTRAINT level_99_achievers_pkey PRIMARY KEY (id)
+);
+CREATE TABLE public.ranking (
+  id integer GENERATED ALWAYS AS IDENTITY NOT NULL,
+  username text NOT NULL DEFAULT ''::text,
+  level integer,
+  experience integer,
+  avatarUrl text,
+  mission text,
+  fruitCaught integer,
+  goldFruitCaught integer,
+  rod json,
+  badges json,
+  hotel text NOT NULL DEFAULT 'com.br'::text,
+  lastaccesstime character varying,
+  membersince character varying,
+  updatedat character varying,
+  online boolean,
+  status text,
+  CONSTRAINT ranking_pkey PRIMARY KEY (id)
+);
+CREATE TABLE public.xp_history (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  username text NOT NULL,
+  hotel text,
+  log_date date,
+  experience bigint,
+  created_at timestamp without time zone,
+  logged_at timestamp with time zone,
+  level integer,
+  CONSTRAINT xp_history_pkey PRIMARY KEY (id)
+);

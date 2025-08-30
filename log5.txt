@@ -1,0 +1,50 @@
+chunk-OPOV2QK3.js?v=c07ac764:21551 Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+i18n.js:250 i18next: languageChanged pt-BR
+i18n.js:250 i18next: initialized {debug: true, initAsync: true, ns: Array(1), defaultNS: Array(1), fallbackLng: Array(1), …}
+api.js:66 
+            
+            
+           POST http://localhost:3001/api/v1/auth/login 401 (Unauthorized)
+dispatchXhrRequest @ axios.js?v=c07ac764:1672
+xhr @ axios.js?v=c07ac764:1552
+dispatchRequest @ axios.js?v=c07ac764:2027
+Promise.then
+_request @ axios.js?v=c07ac764:2230
+request @ axios.js?v=c07ac764:2139
+httpMethod @ axios.js?v=c07ac764:2277
+wrap @ axios.js?v=c07ac764:8
+login @ api.js:66
+handleSubmit @ Login.jsx:25
+callCallback2 @ chunk-OPOV2QK3.js?v=c07ac764:3674
+invokeGuardedCallbackDev @ chunk-OPOV2QK3.js?v=c07ac764:3699
+invokeGuardedCallback @ chunk-OPOV2QK3.js?v=c07ac764:3733
+invokeGuardedCallbackAndCatchFirstError @ chunk-OPOV2QK3.js?v=c07ac764:3736
+executeDispatch @ chunk-OPOV2QK3.js?v=c07ac764:7014
+processDispatchQueueItemsInOrder @ chunk-OPOV2QK3.js?v=c07ac764:7034
+processDispatchQueue @ chunk-OPOV2QK3.js?v=c07ac764:7043
+dispatchEventsForPlugins @ chunk-OPOV2QK3.js?v=c07ac764:7051
+(anonymous) @ chunk-OPOV2QK3.js?v=c07ac764:7174
+batchedUpdates$1 @ chunk-OPOV2QK3.js?v=c07ac764:18913
+batchedUpdates @ chunk-OPOV2QK3.js?v=c07ac764:3579
+dispatchEventForPluginEventSystem @ chunk-OPOV2QK3.js?v=c07ac764:7173
+dispatchEventWithEnableCapturePhaseSelectiveHydrationWithoutDiscreteEventReplay @ chunk-OPOV2QK3.js?v=c07ac764:5478
+dispatchEvent @ chunk-OPOV2QK3.js?v=c07ac764:5472
+dispatchDiscreteEvent @ chunk-OPOV2QK3.js?v=c07ac764:5449
+Login.jsx:36 Login error: AxiosError {message: 'Request failed with status code 401', name: 'AxiosError', code: 'ERR_BAD_REQUEST', config: {…}, request: XMLHttpRequest, …}
+handleSubmit @ Login.jsx:36
+await in handleSubmit
+callCallback2 @ chunk-OPOV2QK3.js?v=c07ac764:3674
+invokeGuardedCallbackDev @ chunk-OPOV2QK3.js?v=c07ac764:3699
+invokeGuardedCallback @ chunk-OPOV2QK3.js?v=c07ac764:3733
+invokeGuardedCallbackAndCatchFirstError @ chunk-OPOV2QK3.js?v=c07ac764:3736
+executeDispatch @ chunk-OPOV2QK3.js?v=c07ac764:7014
+processDispatchQueueItemsInOrder @ chunk-OPOV2QK3.js?v=c07ac764:7034
+processDispatchQueue @ chunk-OPOV2QK3.js?v=c07ac764:7043
+dispatchEventsForPlugins @ chunk-OPOV2QK3.js?v=c07ac764:7051
+(anonymous) @ chunk-OPOV2QK3.js?v=c07ac764:7174
+batchedUpdates$1 @ chunk-OPOV2QK3.js?v=c07ac764:18913
+batchedUpdates @ chunk-OPOV2QK3.js?v=c07ac764:3579
+dispatchEventForPluginEventSystem @ chunk-OPOV2QK3.js?v=c07ac764:7173
+dispatchEventWithEnableCapturePhaseSelectiveHydrationWithoutDiscreteEventReplay @ chunk-OPOV2QK3.js?v=c07ac764:5478
+dispatchEvent @ chunk-OPOV2QK3.js?v=c07ac764:5472
+dispatchDiscreteEvent @ chunk-OPOV2QK3.js?v=c07ac764:5449

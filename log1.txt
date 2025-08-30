@@ -1,0 +1,324 @@
+react refresh:37 Download the React DevTools for a better development experience: https://react.dev/link/react-devtools
+scheduler.development.js:14 [Violation]'message' handler took 229ms
+App.js:747   GET https://origins.habbo.com.br/api/public/users/hhobr-b1c7ae03a38bd8dbb56f448c76f028f3/profile 504 (Gateway Timeout)
+(anônimo) @ App.js:747
+await in (anônimo)
+fetchLastSearchedPlayers @ App.js:717
+await in fetchLastSearchedPlayers
+(anônimo) @ App.js:797
+react-stack-bottom-frame @ react-dom-client.development.js:23949
+runWithFiberInDEV @ react-dom-client.development.js:1518
+commitHookEffectListMount @ react-dom-client.development.js:11886
+commitHookPassiveMountEffects @ react-dom-client.development.js:12024
+commitPassiveMountOnFiber @ react-dom-client.development.js:13840
+recursivelyTraversePassiveMountEffects @ react-dom-client.development.js:13813
+commitPassiveMountOnFiber @ react-dom-client.development.js:13957
+recursivelyTraversePassiveMountEffects @ react-dom-client.development.js:13813
+commitPassiveMountOnFiber @ react-dom-client.development.js:13853
+flushPassiveEffects @ react-dom-client.development.js:15737
+(anônimo) @ react-dom-client.development.js:15379
+performWorkUntilDeadline @ scheduler.development.js:45
+<App>
+exports.jsxDEV @ react-jsx-dev-runtime.development.js:336
+./src/index.js @ index.js:9
+options.factory @ react refresh:37
+__webpack_require__ @ bootstrap:22
+(anônimo) @ startup:7
+(anônimo) @ startup:7
+[NOVO] Explique os erros do Console usando o Copilot no Edge: clique em
+         
+         para explicar um erro.
+        Saiba mais
+        Não mostrar novamente
+App.js:747   GET https://origins.habbo.com.br/api/public/users/hhobr-74ccfb51150bc41832a025a80dd2d9df/profile 504 (Gateway Timeout)
+(anônimo) @ App.js:747
+await in (anônimo)
+fetchLastSearchedPlayers @ App.js:717
+await in fetchLastSearchedPlayers
+(anônimo) @ App.js:797
+react-stack-bottom-frame @ react-dom-client.development.js:23949
+runWithFiberInDEV @ react-dom-client.development.js:1518
+commitHookEffectListMount @ react-dom-client.development.js:11886
+commitHookPassiveMountEffects @ react-dom-client.development.js:12024
+commitPassiveMountOnFiber @ react-dom-client.development.js:13840
+recursivelyTraversePassiveMountEffects @ react-dom-client.development.js:13813
+commitPassiveMountOnFiber @ react-dom-client.development.js:13957
+recursivelyTraversePassiveMountEffects @ react-dom-client.development.js:13813
+commitPassiveMountOnFiber @ react-dom-client.development.js:13853
+flushPassiveEffects @ react-dom-client.development.js:15737
+(anônimo) @ react-dom-client.development.js:15379
+performWorkUntilDeadline @ scheduler.development.js:45
+<App>
+exports.jsxDEV @ react-jsx-dev-runtime.development.js:336
+./src/index.js @ index.js:9
+options.factory @ react refresh:37
+__webpack_require__ @ bootstrap:22
+(anônimo) @ startup:7
+(anônimo) @ startup:7
+App.js:747   GET https://origins.habbo.com.br/api/public/users/hhobr-c42c5317d5f5f0f6a78c122c667cab6b/profile 504 (Gateway Timeout)
+(anônimo) @ App.js:747
+await in (anônimo)
+fetchLastSearchedPlayers @ App.js:717
+await in fetchLastSearchedPlayers
+(anônimo) @ App.js:797
+react-stack-bottom-frame @ react-dom-client.development.js:23949
+runWithFiberInDEV @ react-dom-client.development.js:1518
+commitHookEffectListMount @ react-dom-client.development.js:11886
+commitHookPassiveMountEffects @ react-dom-client.development.js:12024
+commitPassiveMountOnFiber @ react-dom-client.development.js:13840
+recursivelyTraversePassiveMountEffects @ react-dom-client.development.js:13813
+commitPassiveMountOnFiber @ react-dom-client.development.js:13957
+recursivelyTraversePassiveMountEffects @ react-dom-client.development.js:13813
+commitPassiveMountOnFiber @ react-dom-client.development.js:13853
+flushPassiveEffects @ react-dom-client.development.js:15737
+(anônimo) @ react-dom-client.development.js:15379
+performWorkUntilDeadline @ scheduler.development.js:45
+<App>
+exports.jsxDEV @ react-jsx-dev-runtime.development.js:336
+./src/index.js @ index.js:9
+options.factory @ react refresh:37
+__webpack_require__ @ bootstrap:22
+(anônimo) @ startup:7
+(anônimo) @ startup:7
+App.js:747   GET https://origins.habbo.com/api/public/users/hhous-fdd72e15e5926d0dc80e256b9984bc36/profile 504 (Gateway Timeout)
+(anônimo) @ App.js:747
+await in (anônimo)
+fetchLastSearchedPlayers @ App.js:717
+await in fetchLastSearchedPlayers
+(anônimo) @ App.js:797
+react-stack-bottom-frame @ react-dom-client.development.js:23949
+runWithFiberInDEV @ react-dom-client.development.js:1518
+commitHookEffectListMount @ react-dom-client.development.js:11886
+commitHookPassiveMountEffects @ react-dom-client.development.js:12024
+commitPassiveMountOnFiber @ react-dom-client.development.js:13840
+recursivelyTraversePassiveMountEffects @ react-dom-client.development.js:13813
+commitPassiveMountOnFiber @ react-dom-client.development.js:13957
+recursivelyTraversePassiveMountEffects @ react-dom-client.development.js:13813
+commitPassiveMountOnFiber @ react-dom-client.development.js:13853
+flushPassiveEffects @ react-dom-client.development.js:15737
+(anônimo) @ react-dom-client.development.js:15379
+performWorkUntilDeadline @ scheduler.development.js:45
+<App>
+exports.jsxDEV @ react-jsx-dev-runtime.development.js:336
+./src/index.js @ index.js:9
+options.factory @ react refresh:37
+__webpack_require__ @ bootstrap:22
+(anônimo) @ startup:7
+(anônimo) @ startup:7
+App.js:747   GET https://origins.habbo.com.br/api/public/users/hhobr-b1c7ae03a38bd8dbb56f448c76f028f3/profile 504 (Gateway Timeout)
+(anônimo) @ App.js:747
+await in (anônimo)
+fetchLastSearchedPlayers @ App.js:717
+await in fetchLastSearchedPlayers
+(anônimo) @ App.js:797
+react-stack-bottom-frame @ react-dom-client.development.js:23949
+runWithFiberInDEV @ react-dom-client.development.js:1518
+commitHookEffectListMount @ react-dom-client.development.js:11886
+commitHookPassiveMountEffects @ react-dom-client.development.js:12024
+reconnectPassiveEffects @ react-dom-client.development.js:14004
+recursivelyTraverseReconnectPassiveEffects @ react-dom-client.development.js:13975
+reconnectPassiveEffects @ react-dom-client.development.js:14051
+doubleInvokeEffectsOnFiber @ react-dom-client.development.js:15964
+runWithFiberInDEV @ react-dom-client.development.js:1518
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15925
+commitDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15977
+flushPassiveEffects @ react-dom-client.development.js:15747
+(anônimo) @ react-dom-client.development.js:15379
+performWorkUntilDeadline @ scheduler.development.js:45
+<App>
+exports.jsxDEV @ react-jsx-dev-runtime.development.js:336
+./src/index.js @ index.js:9
+options.factory @ react refresh:37
+__webpack_require__ @ bootstrap:22
+(anônimo) @ startup:7
+(anônimo) @ startup:7
+localhost/:1  Access to fetch at 'https://origins.habbo.com.br/api/public/users/hhobr-c42c5317d5f5f0f6a78c122c667cab6b/profile' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+App.js:747   GET https://origins.habbo.com.br/api/public/users/hhobr-c42c5317d5f5f0f6a78c122c667cab6b/profile net::ERR_FAILED 502 (Bad Gateway)
+(anônimo) @ App.js:747
+await in (anônimo)
+fetchLastSearchedPlayers @ App.js:717
+await in fetchLastSearchedPlayers
+(anônimo) @ App.js:797
+react-stack-bottom-frame @ react-dom-client.development.js:23949
+runWithFiberInDEV @ react-dom-client.development.js:1518
+commitHookEffectListMount @ react-dom-client.development.js:11886
+commitHookPassiveMountEffects @ react-dom-client.development.js:12024
+reconnectPassiveEffects @ react-dom-client.development.js:14004
+recursivelyTraverseReconnectPassiveEffects @ react-dom-client.development.js:13975
+reconnectPassiveEffects @ react-dom-client.development.js:14051
+doubleInvokeEffectsOnFiber @ react-dom-client.development.js:15964
+runWithFiberInDEV @ react-dom-client.development.js:1518
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15925
+commitDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15977
+flushPassiveEffects @ react-dom-client.development.js:15747
+(anônimo) @ react-dom-client.development.js:15379
+performWorkUntilDeadline @ scheduler.development.js:45
+<App>
+exports.jsxDEV @ react-jsx-dev-runtime.development.js:336
+./src/index.js @ index.js:9
+options.factory @ react refresh:37
+__webpack_require__ @ bootstrap:22
+(anônimo) @ startup:7
+(anônimo) @ startup:7
+App.js:750  Error fetching profile: Failed to fetch
+(anônimo) @ App.js:750
+await in (anônimo)
+fetchLastSearchedPlayers @ App.js:717
+await in fetchLastSearchedPlayers
+(anônimo) @ App.js:797
+react-stack-bottom-frame @ react-dom-client.development.js:23949
+runWithFiberInDEV @ react-dom-client.development.js:1518
+commitHookEffectListMount @ react-dom-client.development.js:11886
+commitHookPassiveMountEffects @ react-dom-client.development.js:12024
+reconnectPassiveEffects @ react-dom-client.development.js:14004
+recursivelyTraverseReconnectPassiveEffects @ react-dom-client.development.js:13975
+reconnectPassiveEffects @ react-dom-client.development.js:14051
+doubleInvokeEffectsOnFiber @ react-dom-client.development.js:15964
+runWithFiberInDEV @ react-dom-client.development.js:1518
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15925
+commitDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15977
+flushPassiveEffects @ react-dom-client.development.js:15747
+(anônimo) @ react-dom-client.development.js:15379
+performWorkUntilDeadline @ scheduler.development.js:45
+<App>
+exports.jsxDEV @ react-jsx-dev-runtime.development.js:336
+./src/index.js @ index.js:9
+options.factory @ react refresh:37
+__webpack_require__ @ bootstrap:22
+(anônimo) @ startup:7
+(anônimo) @ startup:7
+App.js:747   GET https://origins.habbo.com.br/api/public/users/hhobr-8b158c8b22487acb1aec24db40816cff/profile 504 (Gateway Timeout)
+(anônimo) @ App.js:747
+await in (anônimo)
+fetchLastSearchedPlayers @ App.js:717
+await in fetchLastSearchedPlayers
+(anônimo) @ App.js:797
+react-stack-bottom-frame @ react-dom-client.development.js:23949
+runWithFiberInDEV @ react-dom-client.development.js:1518
+commitHookEffectListMount @ react-dom-client.development.js:11886
+commitHookPassiveMountEffects @ react-dom-client.development.js:12024
+commitPassiveMountOnFiber @ react-dom-client.development.js:13840
+recursivelyTraversePassiveMountEffects @ react-dom-client.development.js:13813
+commitPassiveMountOnFiber @ react-dom-client.development.js:13957
+recursivelyTraversePassiveMountEffects @ react-dom-client.development.js:13813
+commitPassiveMountOnFiber @ react-dom-client.development.js:13853
+flushPassiveEffects @ react-dom-client.development.js:15737
+(anônimo) @ react-dom-client.development.js:15379
+performWorkUntilDeadline @ scheduler.development.js:45
+<App>
+exports.jsxDEV @ react-jsx-dev-runtime.development.js:336
+./src/index.js @ index.js:9
+options.factory @ react refresh:37
+__webpack_require__ @ bootstrap:22
+(anônimo) @ startup:7
+(anônimo) @ startup:7
+localhost/:1  Access to fetch at 'https://origins.habbo.com.br/api/public/users/hhobr-8b158c8b22487acb1aec24db40816cff/profile' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+App.js:747   GET https://origins.habbo.com.br/api/public/users/hhobr-8b158c8b22487acb1aec24db40816cff/profile net::ERR_FAILED 502 (Bad Gateway)
+(anônimo) @ App.js:747
+await in (anônimo)
+fetchLastSearchedPlayers @ App.js:717
+await in fetchLastSearchedPlayers
+(anônimo) @ App.js:797
+react-stack-bottom-frame @ react-dom-client.development.js:23949
+runWithFiberInDEV @ react-dom-client.development.js:1518
+commitHookEffectListMount @ react-dom-client.development.js:11886
+commitHookPassiveMountEffects @ react-dom-client.development.js:12024
+reconnectPassiveEffects @ react-dom-client.development.js:14004
+recursivelyTraverseReconnectPassiveEffects @ react-dom-client.development.js:13975
+reconnectPassiveEffects @ react-dom-client.development.js:14051
+doubleInvokeEffectsOnFiber @ react-dom-client.development.js:15964
+runWithFiberInDEV @ react-dom-client.development.js:1518
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15925
+commitDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15977
+flushPassiveEffects @ react-dom-client.development.js:15747
+(anônimo) @ react-dom-client.development.js:15379
+performWorkUntilDeadline @ scheduler.development.js:45
+<App>
+exports.jsxDEV @ react-jsx-dev-runtime.development.js:336
+./src/index.js @ index.js:9
+options.factory @ react refresh:37
+__webpack_require__ @ bootstrap:22
+(anônimo) @ startup:7
+(anônimo) @ startup:7
+App.js:750  Error fetching profile: Failed to fetch
+(anônimo) @ App.js:750
+await in (anônimo)
+fetchLastSearchedPlayers @ App.js:717
+await in fetchLastSearchedPlayers
+(anônimo) @ App.js:797
+react-stack-bottom-frame @ react-dom-client.development.js:23949
+runWithFiberInDEV @ react-dom-client.development.js:1518
+commitHookEffectListMount @ react-dom-client.development.js:11886
+commitHookPassiveMountEffects @ react-dom-client.development.js:12024
+reconnectPassiveEffects @ react-dom-client.development.js:14004
+recursivelyTraverseReconnectPassiveEffects @ react-dom-client.development.js:13975
+reconnectPassiveEffects @ react-dom-client.development.js:14051
+doubleInvokeEffectsOnFiber @ react-dom-client.development.js:15964
+runWithFiberInDEV @ react-dom-client.development.js:1518
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15925
+commitDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15977
+flushPassiveEffects @ react-dom-client.development.js:15747
+(anônimo) @ react-dom-client.development.js:15379
+performWorkUntilDeadline @ scheduler.development.js:45
+<App>
+exports.jsxDEV @ react-jsx-dev-runtime.development.js:336
+./src/index.js @ index.js:9
+options.factory @ react refresh:37
+__webpack_require__ @ bootstrap:22
+(anônimo) @ startup:7
+(anônimo) @ startup:7
+App.js:747   GET https://origins.habbo.com.br/api/public/users/hhobr-74ccfb51150bc41832a025a80dd2d9df/profile 504 (Gateway Timeout)
+(anônimo) @ App.js:747
+await in (anônimo)
+fetchLastSearchedPlayers @ App.js:717
+await in fetchLastSearchedPlayers
+(anônimo) @ App.js:797
+react-stack-bottom-frame @ react-dom-client.development.js:23949
+runWithFiberInDEV @ react-dom-client.development.js:1518
+commitHookEffectListMount @ react-dom-client.development.js:11886
+commitHookPassiveMountEffects @ react-dom-client.development.js:12024
+reconnectPassiveEffects @ react-dom-client.development.js:14004
+recursivelyTraverseReconnectPassiveEffects @ react-dom-client.development.js:13975
+reconnectPassiveEffects @ react-dom-client.development.js:14051
+doubleInvokeEffectsOnFiber @ react-dom-client.development.js:15964
+runWithFiberInDEV @ react-dom-client.development.js:1518
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15925
+commitDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15977
+flushPassiveEffects @ react-dom-client.development.js:15747
+(anônimo) @ react-dom-client.development.js:15379
+performWorkUntilDeadline @ scheduler.development.js:45
+<App>
+exports.jsxDEV @ react-jsx-dev-runtime.development.js:336
+./src/index.js @ index.js:9
+options.factory @ react refresh:37
+__webpack_require__ @ bootstrap:22
+(anônimo) @ startup:7
+(anônimo) @ startup:7
+App.js:747   GET https://origins.habbo.com/api/public/users/hhous-fdd72e15e5926d0dc80e256b9984bc36/profile 504 (Gateway Timeout)
+(anônimo) @ App.js:747
+await in (anônimo)
+fetchLastSearchedPlayers @ App.js:717
+await in fetchLastSearchedPlayers
+(anônimo) @ App.js:797
+react-stack-bottom-frame @ react-dom-client.development.js:23949
+runWithFiberInDEV @ react-dom-client.development.js:1518
+commitHookEffectListMount @ react-dom-client.development.js:11886
+commitHookPassiveMountEffects @ react-dom-client.development.js:12024
+reconnectPassiveEffects @ react-dom-client.development.js:14004
+recursivelyTraverseReconnectPassiveEffects @ react-dom-client.development.js:13975
+reconnectPassiveEffects @ react-dom-client.development.js:14051
+doubleInvokeEffectsOnFiber @ react-dom-client.development.js:15964
+runWithFiberInDEV @ react-dom-client.development.js:1518
+recursivelyTraverseAndDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15925
+commitDoubleInvokeEffectsInDEV @ react-dom-client.development.js:15977
+flushPassiveEffects @ react-dom-client.development.js:15747
+(anônimo) @ react-dom-client.development.js:15379
+performWorkUntilDeadline @ scheduler.development.js:45
+<App>
+exports.jsxDEV @ react-jsx-dev-runtime.development.js:336
+./src/index.js @ index.js:9
+options.factory @ react refresh:37
+__webpack_require__ @ bootstrap:22
+(anônimo) @ startup:7
+(anônimo) @ startup:7
+scheduler.development.js:14 [Violation]'message' handler took 150ms

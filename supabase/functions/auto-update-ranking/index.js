@@ -64,24 +64,24 @@ const updatePromises = playersToUpdate.map((player) => __awaiter(void 0, void 0,
         const userData = yield userRes.json();
         if (!userData.uniqueId)
             return;
-        const fishingRes = yield fetch(`https://origins.habbo.${player.hotel}/api/public/skills/${userData.uniqueId}?skillType=FISHING`);
-        if (!fishingRes.ok) {
-            console.error(`API do Habbo falhou para ${player.username} (skill): ${fishingRes.status}`);
+        const gardeningRes = yield fetch(`https://origins.habbo.${player.hotel}/api/public/skills/${userData.uniqueId}?skillType=GARDENING`);
+        if (!gardeningRes.ok) {
+            console.error(`API do Habbo falhou para ${player.username} (skill): ${gardeningRes.status}`);
             return;
         }
-        const fishingData = yield fishingRes.json();
+        const gardeningData = yield gardeningRes.json();
         // 3. Montar o objeto com os dados atualizados
         const updatedPlayer = {
             username: player.username,
             hotel: player.hotel,
-            level: fishingData.level,
-            experience: fishingData.experience,
+            level: gardeningData.level,
+            experience: gardeningData.experience,
             avatarUrl: `https://www.habbo.${player.hotel}/habbo-imaging/avatarimage?figure=${userData.figureString}&size=l&direction=2&head_direction=2&gesture=sml&action=wav`,
             mission: userData.motto,
             // A lógica de emblemas e outras coisas pode ser adicionada aqui se necessário
-            fishCaught: fishingData.fishCaught,
-            goldFishCaught: fishingData.goldFishCaught,
-            rod: fishingData.rod,
+            fruitsHarvested: gardeningData.fruitsHarvested,
+            goldFruitsHarvested: gardeningData.goldFruitsHarvested,
+            rod: gardeningData.tool,
             updatedat: new Date().toISOString(), // A data da atualização!
         };
         // 4. Salvar (Upsert) o jogador atualizado no banco

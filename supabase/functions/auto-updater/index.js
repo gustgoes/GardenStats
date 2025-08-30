@@ -30,10 +30,10 @@ function updateSinglePlayer(supabase, player) {
             const userData = yield userRes.json();
             if (!userData.uniqueId)
                 return;
-            const fishingRes = yield fetch(`https://origins.habbo.${player.hotel}/api/public/skills/${userData.uniqueId}?skillType=FISHING`);
-            if (!fishingRes.ok)
+            const gardeningRes = yield fetch(`https://origins.habbo.${player.hotel}/api/public/skills/${userData.uniqueId}?skillType=GARDENING`);
+            if (!gardeningRes.ok)
                 return;
-            const fishingData = yield fishingRes.json();
+            const gardeningData = yield gardeningRes.json();
             // --- 👇 NOVA LÓGICA DE ACUMULAÇÃO DE EMBLEMAS 👇 ---
             // 1. Pega os emblemas que já temos no nosso banco de dados
             const { data: existingPlayer } = yield supabase
@@ -62,14 +62,14 @@ function updateSinglePlayer(supabase, player) {
             const playerToSave = {
                 username: player.username.toLowerCase(),
                 hotel: player.hotel,
-                level: fishingData.level,
-                experience: fishingData.experience,
+                level: gardeningData.level,
+                experience: gardeningData.experience,
                 avatarUrl: `https://www.habbo.${player.hotel}/habbo-imaging/avatarimage?figure=${userData.figureString}&size=l&direction=2&head_direction=2`,
                 mission: userData.motto,
                 badges: finalBadges, // <-- Usa a nova lista acumulada
-                fishCaught: fishingData.fishCaught,
-                goldFishCaught: fishingData.goldFishCaught,
-                rod: fishingData.rod,
+                fruitsHarvested: gardeningData.fruitsHarvested,
+                goldFruitsHarvested: gardeningData.goldFruitsHarvested,
+                rod: gardeningData.tool,
                 updatedat: new Date().toISOString(),
                 status: null,
             };

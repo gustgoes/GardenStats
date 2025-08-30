@@ -1,0 +1,22 @@
+Compiled with problems:
+×
+ERROR
+[eslint] 
+src\App.js
+  Line 475:17:  'rpcError' is not defined                  no-undef
+  Line 475:33:  'rpcError' is not defined                  no-undef
+  Line 477:33:  'rankingData' is not defined               no-undef
+  Line 515:16:  'fetchError' is not defined                no-undef
+  Line 515:34:  'fetchError' is not defined                no-undef
+  Line 516:17:  'xpLogs' is not defined                    no-undef
+  Line 517:34:  'xpLogs' is not defined                    no-undef
+  Line 536:16:  'saveError' is not defined                 no-undef
+  Line 536:33:  'saveError' is not defined                 no-undef
+  Line 554:22:  'existingAchiever' is not defined          no-undef
+  Line 606:17:  'existingPlayerData' is not defined        no-undef
+  Line 606:53:  'existingPlayerData' is not defined        no-undef
+  Line 608:17:  'existingPlayerData' is not defined        no-undef
+  Line 796:9:   'fetchLevel99Achievers' is not defined     no-undef
+  Line 797:9:   'fetchLastSearchedPlayers' is not defined  no-undef
+
+Search for the keywords to learn more about each error.

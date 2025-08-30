@@ -13,17 +13,18 @@ interface HabboUserData {
   motto: string;
   selectedBadges: any[];
 }
-interface HabboFishingData {
+interface HabboGardeningData {
   level: number;
   experience: number;
-  fishCaught: number;
-  goldFishCaught: number;
+  fruitsHarvested: number;
+  goldFruitsHarvested: number;
   rod: any;
 }
 interface Badge {
   code: string;
   name: string;
   description: string;
+  scannedAt: string; // Adicionado para rastrear a data de escaneamento
 }
 
 async function updateSinglePlayer(supabase: SupabaseClient, player: Player) {
@@ -41,13 +42,12 @@ async function updateSinglePlayer(supabase: SupabaseClient, player: Player) {
     }
     const userData: HabboUserData = await userRes.json();
     if (!userData.uniqueId) return;
-    const fishingRes = await fetch(`https://origins.habbo.${player.hotel}/api/public/skills/${userData.uniqueId}?skillType=FISHING`);
-    if (!fishingRes.ok) return;
-    const fishingData: HabboFishingData = await fishingRes.json();
+    const gardeningRes = await fetch(`https://origins.habbo.${player.hotel}/api/public/skills/${userData.uniqueId}?skillType=GARDENING`);
+    if (!gardeningRes.ok) return;
+    const gardeningData: HabboGardeningData = await gardeningRes.json();
 
-    // --- 👇 NOVA LÓGICA DE ACUMULAÇÃO DE EMBLEMAS 👇 ---
+    // --- 👇 NOVA LÓGICA DE ACUMULAÇÃO DE EMBLEMAS COM TIMESTAMP (CORRIGIDA) 👇 ---
     
-    // 1. Pega os emblemas que já temos no nosso banco de dados
     const { data: existingPlayer } = await supabase
       .from('ranking')
       .select('badges')
@@ -57,21 +57,26 @@ async function updateSinglePlayer(supabase: SupabaseClient, player: Player) {
 
     const apiBadges: Badge[] = userData.selectedBadges || [];
     const dbBadges: Badge[] = existingPlayer?.badges || [];
+    const now = new Date().toISOString();
     
-    // 2. Usa um Map para juntar as duas listas e remover duplicatas automaticamente
     const combinedBadgesMap = new Map<string, Badge>();
     
-    // Adiciona os emblemas antigos primeiro
+    // Adiciona os emblemas do banco de dados primeiro
     dbBadges.forEach(badge => {
       if (badge && badge.code) combinedBadgesMap.set(badge.code, badge);
     });
     
-    // Adiciona/sobrescreve com os emblemas novos da API
-    apiBadges.forEach(badge => {
-      if (badge && badge.code) combinedBadgesMap.set(badge.code, badge);
+    // Mescla com os emblemas da API
+    apiBadges.forEach(apiBadge => {
+      if (apiBadge && apiBadge.code) {
+        const existingBadge = combinedBadgesMap.get(apiBadge.code);
+        // Se o emblema já existe, mantém o 'scannedAt' original, senão, usa a data atual.
+        // A lógica `|| now` garante que emblemas antigos sem a data a recebam agora.
+        const scannedAt = existingBadge?.scannedAt || now;
+        combinedBadgesMap.set(apiBadge.code, { ...apiBadge, scannedAt });
+      }
     });
 
-    // 3. Cria a lista final e completa
     const finalBadges = Array.from(combinedBadgesMap.values());
 
     // --- FIM DA NOVA LÓGICA ---
@@ -79,14 +84,14 @@ async function updateSinglePlayer(supabase: SupabaseClient, player: Player) {
     const playerToSave = {
       username: player.username.toLowerCase(),
       hotel: player.hotel,
-      level: fishingData.level,
-      experience: fishingData.experience,
+      level: gardeningData.level,
+      experience: gardeningData.experience,
       avatarUrl: `https://www.habbo.${player.hotel}/habbo-imaging/avatarimage?figure=${userData.figureString}&size=l&direction=2&head_direction=2`,
       mission: userData.motto,
       badges: finalBadges, // <-- Usa a nova lista acumulada
-      fishCaught: fishingData.fishCaught,
-      goldFishCaught: fishingData.goldFishCaught,
-      rod: fishingData.rod,
+      fruitsHarvested: gardeningData.fruitsHarvested,
+      goldFruitsHarvested: gardeningData.goldFruitsHarvested,
+      tool: gardeningData.tool,
       updatedat: new Date().toISOString(),
       status: null,
     };
@@ -107,41 +112,71 @@ async function updateSinglePlayer(supabase: SupabaseClient, player: Player) {
 }
 
 // A função 'serve' continua a mesma
-serve(async (_req) => {
-  try {
-    const supabaseClient = createClient(
-      Deno.env.get('SUPABASE_URL') ?? '',
-      Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? ''
-    );
-    const hoteisParaAtualizar = ['com.br', 'com', 'es'];
-    let jogadoresParaAtualizar: Player[] = [];
-    for (const hotel of hoteisParaAtualizar) {
-      const { data: jogador, error } = await supabaseClient
-        .from('ranking')
-        .select('username, hotel')
-        .eq('hotel', hotel)
-        .order('updatedat', { ascending: true, nullsFirst: true })
-        .limit(1)
-        .single();
-      if (jogador && !error) {
-        jogadoresParaAtualizar.push(jogador);
+serve(async (req) => {
+  // Rota para o proxy
+  if (req.method === 'GET') {
+    const url = new URL(req.url);
+    const hotel = url.searchParams.get('hotel');
+    const path = url.searchParams.get('path');
+
+    if (hotel && path) {
+      try {
+        const targetUrl = `https://origins.habbo.${hotel}/api/public/${path}`;
+        const response = await fetch(targetUrl);
+        const data = await response.json();
+        return new Response(JSON.stringify(data), {
+          headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+          status: response.status,
+        });
+      } catch (error) {
+        return new Response(JSON.stringify({ error: error.message }), {
+          headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+          status: 500,
+        });
       }
     }
-    if (jogadoresParaAtualizar.length === 0) {
-      return new Response(JSON.stringify({ message: "Nenhum jogador para atualizar." }), { headers: { 'Content-Type': 'application/json' } });
-    }
-    console.log(`Iniciando ciclo de atualização intercalada para ${jogadoresParaAtualizar.length} jogadores...`);
-    for (const jogador of jogadoresParaAtualizar) {
-      await updateSinglePlayer(supabaseClient, jogador);
-      await new Promise(resolve => setTimeout(resolve, 1000));
-    }
-    console.log("Ciclo de atualização intercalada concluído com sucesso.");
-    return new Response(JSON.stringify({ message: `Ciclo concluído para ${jogadoresParaAtualizar.length} jogadores.` }), {
-      headers: { 'Content-Type': 'application/json' },
-      status: 200,
-    });
-  } catch (err) {
-    console.error("Erro fatal no ciclo da Edge Function:", err.message);
-    return new Response(String(err?.message ?? err), { status: 500 });
   }
+
+  // Rota existente para o atualizador automático
+  if (req.method === 'POST') { // Alterado para POST para evitar conflito
+    try {
+      const supabaseClient = createClient(
+        Deno.env.get('SUPABASE_URL') ?? '',
+        Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? ''
+      );
+      const hoteisParaAtualizar = ['com.br', 'com', 'es'];
+      let jogadoresParaAtualizar: Player[] = [];
+      for (const hotel of hoteisParaAtualizar) {
+        const { data: jogador, error } = await supabaseClient
+          .from('ranking')
+          .select('username, hotel')
+          .eq('hotel', hotel)
+          .order('updatedat', { ascending: true, nullsFirst: true })
+          .limit(1)
+          .single();
+        if (jogador && !error) {
+          jogadoresParaAtualizar.push(jogador);
+        }
+      }
+      if (jogadoresParaAtualizar.length === 0) {
+        return new Response(JSON.stringify({ message: "Nenhum jogador para atualizar." }), { headers: { 'Content-Type': 'application/json' } });
+      }
+      console.log(`Iniciando ciclo de atualização intercalada para ${jogadoresParaAtualizar.length} jogadores...`);
+      for (const jogador of jogadoresParaAtualizar) {
+        await updateSinglePlayer(supabaseClient, jogador);
+        await new Promise(resolve => setTimeout(resolve, 1000));
+      }
+      console.log("Ciclo de atualização intercalada concluído com sucesso.");
+      return new Response(JSON.stringify({ message: `Ciclo concluído para ${jogadoresParaAtualizar.length} jogadores.` }), {
+        headers: { 'Content-Type': 'application/json' },
+        status: 200,
+      });
+    } catch (err) {
+      console.error("Erro fatal no ciclo da Edge Function:", err.message);
+      return new Response(String(err?.message ?? err), { status: 500 });
+    }
+  }
+
+  // Resposta padrão para outros métodos
+  return new Response('Método não permitido', { status: 405 });
 });
